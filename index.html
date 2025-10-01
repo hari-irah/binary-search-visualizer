@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Search Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="simulation-panel">
+            <h1>Binary Search Simulation</h1>
+            <div id="array-container"></div>
+            <h2>Status Log</h2>
+            <div id="status-log">
+                <p>Welcome! Enter a number and click 'Search' to begin.</p>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h2>Controls</h2>
+            <div class="controls">
+                <input type="number" id="target-input" placeholder="Enter number to find">
+                <div class="button-group">
+                    <button id="search-btn">Search</button>
+                    <button id="reset-btn">Reset</button>
+                    <button id="mute-btn" title="Toggle Sound">
+                        </button>
+                </div>
+            </div>
+            
+            <div class="speed-control" style="margin-top: 1.5rem;">
+                <label for="speed-slider">Pause after Speech</label>
+                <input type="range" id="speed-slider" min="50" max="1500" value="500" step="50">
+            </div>
+
+            <h2>Infographics</h2>
+            <div class="infographic" id="formula-display">
+                <span class="title">Midpoint Calculation</span>
+                <span class="value">mid = floor((low + high) / 2)</span>
+            </div>
+            <div class="infographic" id="complexity-info">
+                <span class="title">Time Complexity</span>
+                <span class="value">O(log n)</span>
+                <p style="font-size: 0.8rem; margin: 0.5rem 0 0 0; font-family: 'Inter', sans-serif;">Extremely efficient. The search time grows very slowly as the array size increases.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
